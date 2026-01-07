@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>📝 To-Do List</h1>
+    <p class="subtitle">Manage your daily tasks efficiently</p>
+
+    <div class="input-box">
+        <input type="text" id="taskInput" placeholder="Add a new task...">
+        <button id="addBtn">Add</button>
+    </div>
+
+    <div class="stats">
+        <span id="totalTasks">Total: 0</span>
+        <span id="completedTasks">Completed: 0</span>
+    </div>
+
+    <!-- TWO COLUMNS -->
+    <div class="task-columns">
+
+        <div class="column">
+            <h3>To-Do</h3>
+            <ul id="todoList"></ul>
+        </div>
+
+        <div class="column">
+            <h3>Completed</h3>
+            <ul id="completedList"></ul>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
